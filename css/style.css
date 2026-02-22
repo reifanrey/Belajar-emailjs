@@ -1,0 +1,44 @@
+body {
+    font-family: poppins;
+    background-color: rgb(0, 0, 91);    
+    color: white;
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    padding: 20px;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(75, 252, 255, 0.774);
+    background-color: rgba(71, 77, 77, 0.555);
+}
+h1 {
+    text-align: center;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+label {
+    margin-top:8px ;
+}
+input, textarea {
+    padding: 8px;
+    border-radius: 5px;
+}
+button {
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    margin-top: 1rem;
+    padding: 10px;
+    border-radius: 10px;
+}
+footer {
+    margin-top: 1rem;
+    color: gray;
+}
